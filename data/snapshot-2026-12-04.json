@@ -1,0 +1,971 @@
+{
+  "date": "2026-12-04",
+  "queries": [
+    {
+      "query": "commercial painting contractors",
+      "clicks": 0,
+      "impressions": 355,
+      "ctr": 0,
+      "position": 81.8
+    },
+    {
+      "query": "commercial painting",
+      "clicks": 0,
+      "impressions": 226,
+      "ctr": 0,
+      "position": 78.0
+    },
+    {
+      "query": "commercial painting services",
+      "clicks": 0,
+      "impressions": 209,
+      "ctr": 0,
+      "position": 74.2
+    },
+    {
+      "query": "commercial building painters",
+      "clicks": 0,
+      "impressions": 174,
+      "ctr": 0,
+      "position": 79.5
+    },
+    {
+      "query": "painters gawler",
+      "clicks": 0,
+      "impressions": 104,
+      "ctr": 0,
+      "position": 25.4
+    },
+    {
+      "query": "commercial painters adelaide",
+      "clicks": 0,
+      "impressions": 98,
+      "ctr": 0,
+      "position": 50.3
+    },
+    {
+      "query": "commercial painting service",
+      "clicks": 0,
+      "impressions": 92,
+      "ctr": 0,
+      "position": 75.5
+    },
+    {
+      "query": "commercial paint contractors",
+      "clicks": 0,
+      "impressions": 88,
+      "ctr": 0,
+      "position": 84.4
+    },
+    {
+      "query": "painters commercial",
+      "clicks": 0,
+      "impressions": 78,
+      "ctr": 0,
+      "position": 82.2
+    },
+    {
+      "query": "commercial painters",
+      "clicks": 0,
+      "impressions": 77,
+      "ctr": 0,
+      "position": 90.0
+    },
+    {
+      "query": "painters mawson lakes",
+      "clicks": 0,
+      "impressions": 77,
+      "ctr": 0,
+      "position": 39.9
+    },
+    {
+      "query": "how much to redo 2 pack paint on kitchen cupboards",
+      "clicks": 0,
+      "impressions": 70,
+      "ctr": 0,
+      "position": 2.6
+    },
+    {
+      "query": "painters norwood",
+      "clicks": 0,
+      "impressions": 68,
+      "ctr": 0,
+      "position": 33.1
+    },
+    {
+      "query": "commercial painting company",
+      "clicks": 0,
+      "impressions": 67,
+      "ctr": 0,
+      "position": 87.9
+    },
+    {
+      "query": "commercial painting adelaide",
+      "clicks": 0,
+      "impressions": 66,
+      "ctr": 0,
+      "position": 46.1
+    },
+    {
+      "query": "commercial painting companies",
+      "clicks": 0,
+      "impressions": 61,
+      "ctr": 0,
+      "position": 66.3
+    },
+    {
+      "query": "commercial exterior painting",
+      "clicks": 0,
+      "impressions": 60,
+      "ctr": 0,
+      "position": 13.1
+    },
+    {
+      "query": "commercial painting contractor",
+      "clicks": 0,
+      "impressions": 60,
+      "ctr": 0,
+      "position": 86.1
+    },
+    {
+      "query": "heritage home painting",
+      "clicks": 0,
+      "impressions": 60,
+      "ctr": 0,
+      "position": 32.6
+    },
+    {
+      "query": "commercial interior painting services",
+      "clicks": 0,
+      "impressions": 58,
+      "ctr": 0,
+      "position": 2.1
+    },
+    {
+      "query": "commercial painters west lakes",
+      "clicks": 0,
+      "impressions": 52,
+      "ctr": 0,
+      "position": 41.8
+    },
+    {
+      "query": "painter golden grove",
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": 0,
+      "position": 23.7
+    },
+    {
+      "query": "kitchen spray painting",
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 39.6
+    },
+    {
+      "query": "commercial painter adelaide",
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": 0,
+      "position": 39.8
+    },
+    {
+      "query": "commercial exterior painters",
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 3.3
+    },
+    {
+      "query": "painter burnside",
+      "clicks": 0,
+      "impressions": 43,
+      "ctr": 0,
+      "position": 30.3
+    },
+    {
+      "query": "commercial building exterior painting",
+      "clicks": 0,
+      "impressions": 42,
+      "ctr": 0,
+      "position": 41.5
+    },
+    {
+      "query": "commercial painting sa",
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0,
+      "position": 68.4
+    },
+    {
+      "query": "painter gawler",
+      "clicks": 0,
+      "impressions": 39,
+      "ctr": 0,
+      "position": 17.4
+    },
+    {
+      "query": "painters elizabeth park",
+      "clicks": 0,
+      "impressions": 38,
+      "ctr": 0,
+      "position": 50.5
+    },
+    {
+      "query": "painter west lakes",
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 37.4
+    },
+    {
+      "query": "respray kitchen cabinets",
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0,
+      "position": 36.2
+    },
+    {
+      "query": "body corporate painters",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 62.5
+    },
+    {
+      "query": "commercial and residential painting",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 2.4
+    },
+    {
+      "query": "industrial building painting",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 73.6
+    },
+    {
+      "query": "heritage house painting",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 58.5
+    },
+    {
+      "query": "house painters blackwood",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 55.3
+    },
+    {
+      "query": "commercial building painter",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": 0,
+      "position": 72.2
+    },
+    {
+      "query": "heritage building painting",
+      "clicks": 0,
+      "impressions": 30,
+      "ctr": 0,
+      "position": 65.4
+    },
+    {
+      "query": "commercial painting contractors adelaide",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 21.6
+    },
+    {
+      "query": "painter norwood",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 48.7
+    },
+    {
+      "query": "commercial painter sa",
+      "clicks": 0,
+      "impressions": 28,
+      "ctr": 0,
+      "position": 80.6
+    },
+    {
+      "query": "heritage paint removal & surface preparation near me",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 60
+    },
+    {
+      "query": "painters adelaide northern suburbs",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 41.3
+    },
+    {
+      "query": "painters west lakes",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 31.4
+    },
+    {
+      "query": "commercial painters in osborne park",
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 55.1
+    },
+    {
+      "query": "office building painting",
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 64.3
+    },
+    {
+      "query": "commercial painting contractors near me",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 53.4
+    },
+    {
+      "query": "painter",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 1.8
+    },
+    {
+      "query": "adelaide commercial painting",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 50.7
+    },
+    {
+      "query": "exterior commercial painting",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 2.5
+    },
+    {
+      "query": "exterior house painters near me",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 1.5
+    },
+    {
+      "query": "painters near me",
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 0.0476,
+      "position": 6.1
+    },
+    {
+      "query": "exterior painter",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "query": "heritage painting",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 68.5
+    },
+    {
+      "query": "industrial painting adelaide",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 25.4
+    },
+    {
+      "query": "commercial and residential painters",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 16.7
+    },
+    {
+      "query": "commercial painters near me",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 83.3
+    },
+    {
+      "query": "heritage home painters",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 44.6
+    },
+    {
+      "query": "residential and commercial painting",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "query": "body corporate painting services",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 56.6
+    },
+    {
+      "query": "kitchen cupboard respray",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 32.7
+    },
+    {
+      "query": "residential and commercial painters",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 1.6
+    },
+    {
+      "query": "commercial exterior painting services",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 2.2
+    },
+    {
+      "query": "industrial painters adelaide",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 12.9
+    },
+    {
+      "query": "local painters mawson lakes",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 34.6
+    },
+    {
+      "query": "commercial painters bedford park",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 29.9
+    },
+    {
+      "query": "exterior commercial painters",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 1.1
+    },
+    {
+      "query": "heritage painters",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 71.6
+    },
+    {
+      "query": "interior painter",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "query": "painters port adelaide",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 39.2
+    },
+    {
+      "query": "spray painting kitchen cabinets",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 27.9
+    },
+    {
+      "query": "adelaide office painters",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 31.4
+    },
+    {
+      "query": "commercial building painting",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 63.3
+    },
+    {
+      "query": "facilities painting",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 35.4
+    },
+    {
+      "query": "interior commercial painter",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "query": "painters bedford park",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 76.2
+    },
+    {
+      "query": "spray kitchen cupboards",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 52.8
+    },
+    {
+      "query": "adelaide commercial painter",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 57.6
+    },
+    {
+      "query": "factory painting contractor",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 17.9
+    },
+    {
+      "query": "painters aberfoyle park",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 67.4
+    },
+    {
+      "query": "painters skye",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 51.7
+    },
+    {
+      "query": "painting contractors commercial",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 36.2
+    },
+    {
+      "query": "respray kitchen units",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 43.2
+    },
+    {
+      "query": "emergency painting kitchen cupboards near me",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 20.5
+    },
+    {
+      "query": "kitchen cabinet respray",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 34.5
+    },
+    {
+      "query": "paint preparation services kings langley",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 54.2
+    },
+    {
+      "query": "painter salisbury",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 23.8
+    },
+    {
+      "query": "painters and decorators adelaide",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 57.3
+    },
+    {
+      "query": "commercial painters kensington park",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 42
+    },
+    {
+      "query": "commercial painting burnside",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 9.2
+    },
+    {
+      "query": "exterior house painting adelaide",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 29
+    },
+    {
+      "query": "exterior painters adelaide",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 41.5
+    },
+    {
+      "query": "heritage painting adelaide",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 37.1
+    },
+    {
+      "query": "heritage painting company",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 64.9
+    },
+    {
+      "query": "high rise painting contractors",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 54.3
+    },
+    {
+      "query": "house painter",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 1
+    }
+  ],
+  "pages": [
+    {
+      "page": "https://www.mandkpaintingservices.com.au/commercial-painting.html",
+      "clicks": 0,
+      "impressions": 2452,
+      "ctr": 0,
+      "position": 70.1
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/",
+      "clicks": 17,
+      "impressions": 1343,
+      "ctr": 0.0127,
+      "position": 16.0
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/kitchen-respray-guide.html",
+      "clicks": 10,
+      "impressions": 593,
+      "ctr": 0.0169,
+      "position": 19.8
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/heritage-painting-guide.html",
+      "clicks": 2,
+      "impressions": 295,
+      "ctr": 0.0068,
+      "position": 33.9
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/norwood.html",
+      "clicks": 0,
+      "impressions": 250,
+      "ctr": 0,
+      "position": 35.1
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/gawler.html",
+      "clicks": 0,
+      "impressions": 190,
+      "ctr": 0,
+      "position": 24.3
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/kitchen-respray.html",
+      "clicks": 1,
+      "impressions": 166,
+      "ctr": 0.006,
+      "position": 51.2
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/burnside.html",
+      "clicks": 1,
+      "impressions": 138,
+      "ctr": 0.0072,
+      "position": 19.5
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/northern-suburbs.html",
+      "clicks": 0,
+      "impressions": 113,
+      "ctr": 0,
+      "position": 47.8
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/kitchen-respray-guide.html#cost",
+      "clicks": 0,
+      "impressions": 108,
+      "ctr": 0,
+      "position": 4.4
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/kitchen-respray-guide.html#process",
+      "clicks": 0,
+      "impressions": 108,
+      "ctr": 0,
+      "position": 4.4
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/mawson-lakes.html",
+      "clicks": 0,
+      "impressions": 105,
+      "ctr": 0,
+      "position": 17.9
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/golden-grove.html",
+      "clicks": 4,
+      "impressions": 104,
+      "ctr": 0.0385,
+      "position": 16.9
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/west-lakes.html",
+      "clicks": 0,
+      "impressions": 101,
+      "ctr": 0,
+      "position": 32.7
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/kitchen-respray-guide.html#timeline",
+      "clicks": 0,
+      "impressions": 99,
+      "ctr": 0,
+      "position": 3.9
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/kitchen-respray-guide.html#vs-replacement",
+      "clicks": 0,
+      "impressions": 99,
+      "ctr": 0,
+      "position": 3.9
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/salisbury.html",
+      "clicks": 0,
+      "impressions": 74,
+      "ctr": 0,
+      "position": 11.7
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/contact.html",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 12.8
+    },
+    {
+      "page": "https://www.mandkpaintingservices.com.au/golden-grove-painting-guide.html",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 40.1
+    }
+  ],
+  "summary": {
+    "total_clicks": 1,
+    "total_impressions": 3857,
+    "avg_ctr": 0.0003,
+    "avg_position": 52.7,
+    "total_queries": 97,
+    "total_pages": 19,
+    "top_pages": [
+      {
+        "page": "https://www.mandkpaintingservices.com.au/",
+        "clicks": 17,
+        "impressions": 1343,
+        "ctr": 0.0127,
+        "position": 16.0
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/kitchen-respray-guide.html",
+        "clicks": 10,
+        "impressions": 593,
+        "ctr": 0.0169,
+        "position": 19.8
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/golden-grove.html",
+        "clicks": 4,
+        "impressions": 104,
+        "ctr": 0.0385,
+        "position": 16.9
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/heritage-painting-guide.html",
+        "clicks": 2,
+        "impressions": 295,
+        "ctr": 0.0068,
+        "position": 33.9
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/kitchen-respray.html",
+        "clicks": 1,
+        "impressions": 166,
+        "ctr": 0.006,
+        "position": 51.2
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/burnside.html",
+        "clicks": 1,
+        "impressions": 138,
+        "ctr": 0.0072,
+        "position": 19.5
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/commercial-painting.html",
+        "clicks": 0,
+        "impressions": 2452,
+        "ctr": 0,
+        "position": 70.1
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/norwood.html",
+        "clicks": 0,
+        "impressions": 250,
+        "ctr": 0,
+        "position": 35.1
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/gawler.html",
+        "clicks": 0,
+        "impressions": 190,
+        "ctr": 0,
+        "position": 24.3
+      },
+      {
+        "page": "https://www.mandkpaintingservices.com.au/northern-suburbs.html",
+        "clicks": 0,
+        "impressions": 113,
+        "ctr": 0,
+        "position": 47.8
+      }
+    ],
+    "top_queries": [
+      {
+        "query": "painters near me",
+        "clicks": 1,
+        "impressions": 21,
+        "ctr": 0.0476,
+        "position": 6.1
+      },
+      {
+        "query": "commercial painting contractors",
+        "clicks": 0,
+        "impressions": 355,
+        "ctr": 0,
+        "position": 81.8
+      },
+      {
+        "query": "commercial painting",
+        "clicks": 0,
+        "impressions": 226,
+        "ctr": 0,
+        "position": 78.0
+      },
+      {
+        "query": "commercial painting services",
+        "clicks": 0,
+        "impressions": 209,
+        "ctr": 0,
+        "position": 74.2
+      },
+      {
+        "query": "commercial building painters",
+        "clicks": 0,
+        "impressions": 174,
+        "ctr": 0,
+        "position": 79.5
+      },
+      {
+        "query": "painters gawler",
+        "clicks": 0,
+        "impressions": 104,
+        "ctr": 0,
+        "position": 25.4
+      },
+      {
+        "query": "commercial painters adelaide",
+        "clicks": 0,
+        "impressions": 98,
+        "ctr": 0,
+        "position": 50.3
+      },
+      {
+        "query": "commercial painting service",
+        "clicks": 0,
+        "impressions": 92,
+        "ctr": 0,
+        "position": 75.5
+      },
+      {
+        "query": "commercial paint contractors",
+        "clicks": 0,
+        "impressions": 88,
+        "ctr": 0,
+        "position": 84.4
+      },
+      {
+        "query": "painters commercial",
+        "clicks": 0,
+        "impressions": 78,
+        "ctr": 0,
+        "position": 82.2
+      }
+    ]
+  }
+}
